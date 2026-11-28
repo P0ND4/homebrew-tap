@@ -1,8 +1,8 @@
 class DesahogoCli < Formula
   desc "See what is eating your disk and free up space safely, from the terminal"
   homepage "https://github.com/P0ND4/desahogo"
-  url "https://github.com/P0ND4/desahogo/releases/download/v0.5.0/desahogo-cli-0.5.0-macos-universal.tar.gz"
-  sha256 "d4b11ab1bc721df04cc7032084038fa1d6944d67d47ecd3bc842b5ae3374663d"
+  url "https://github.com/P0ND4/desahogo/releases/download/v0.5.1/desahogo-cli-0.5.1-macos-universal.tar.gz"
+  sha256 "642ff7827b4c89fea46a32a0fee2d47b2af056ca62a93adb31928417c2aea724"
   license "MIT"
 
   depends_on :macos
