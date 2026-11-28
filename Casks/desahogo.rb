@@ -1,6 +1,6 @@
 cask "desahogo" do
-  version "0.5.1"
-  sha256 "fa77804f9a7d17a84e7c61aac17b0a4155c265e6e63d8e52581ef79865893ffe"
+  version "0.5.2"
+  sha256 "9dfd9b137c8f1ae7f330c6fc532c9b78c4dec22bde4d859806b32d82fbc46937"
 
   url "https://github.com/P0ND4/desahogo/releases/download/v#{version}/Desahogo.dmg"
   name "Desahogo"
