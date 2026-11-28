@@ -1,6 +1,6 @@
 cask "desahogo" do
-  version "0.3.0"
-  sha256 "fa673ac794db2b83d3767b1042a5a0cd03a76c186d4807a388bb280c452eec0f"
+  version "0.4.0"
+  sha256 "6660016f6bb3c5179b000f28a4351bb74e3368a99e7d04a44b86ed3296bb3d98"
 
   url "https://github.com/P0ND4/desahogo/releases/download/v#{version}/Desahogo.dmg"
   name "Desahogo"
@@ -19,6 +19,7 @@ cask "desahogo" do
   end
 
   zap trash: [
+    "~/Library/Application Support/Desahogo",
     "~/Library/Caches/io.github.p0nd4.desahogo",
     "~/Library/HTTPStorages/io.github.p0nd4.desahogo",
     "~/Library/Preferences/io.github.p0nd4.desahogo.plist",
